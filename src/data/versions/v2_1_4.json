@@ -1,0 +1,691 @@
+{
+  "id": "v2_1_4",
+  "version": "2.1.4",
+  "label": "v2.1.3–2.1.4 — Chốt chuỗi 2.1 (Dự kiến T1/2027)",
+  "shortLabel": "v2.1.4 (Cuối 2.1)",
+  "season": 2,
+  "cnReleaseDate": "2024-08-23 ~ 2024-09-27",
+  "vngReleaseDate": "~01/01/2027 – 29/01/2027 (Dự kiến)",
+  "isDefault": false,
+  "dataSource": "git_boss_plus_verified_21_caps",
+  "sourceCommit": {
+    "fullHash": "d4866cbd1ee9579631fef41d70a9e21773159a92",
+    "shortHash": "d4866cb",
+    "commitDate": "2024-08-01",
+    "subject": "完善界面，修复部分问题，待埋入检查更新特性"
+  },
+  "sourceFiles": [
+    "NshmCalculator.MudClient/wwwroot/data/enemyData.json (2.1英雄团本木桩)",
+    "NshmCalcuator/Shared/CalculatorUtility.cs"
+  ],
+  "milestoneNote": "Phó bản Thiên Cơ Mê Thành Anh Hùng Nội Thành; ra mắt Nội Công Tự Xuân Thu.",
+  "unlockedClasses": [
+    "suimeng",
+    "tieyi",
+    "xuehe",
+    "shenxiang",
+    "suwen",
+    "jiuling",
+    "longyin",
+    "xuanji"
+  ],
+  "features": {
+    "artifactSystem": true,
+    "longyinWeiting": false,
+    "wuyunSystem": false,
+    "statSquish": false
+  },
+  "statRanges": {
+    "attack": {
+      "min": 129,
+      "max": 179,
+      "unit": "flat"
+    },
+    "mainStat": {
+      "min": 21,
+      "max": 29,
+      "unit": "flat"
+    },
+    "agility": {
+      "min": 21,
+      "max": 29,
+      "unit": "flat"
+    },
+    "minMaxAttack": {
+      "min": 168,
+      "max": 234,
+      "unit": "flat"
+    },
+    "bossRestraint": {
+      "min": 96,
+      "max": 133,
+      "unit": "flat"
+    },
+    "breakDefense": {
+      "min": 189,
+      "max": 262,
+      "unit": "flat"
+    },
+    "crit": {
+      "min": 66,
+      "max": 91,
+      "unit": "flat"
+    },
+    "hit": {
+      "min": 55,
+      "max": 77,
+      "unit": "flat"
+    },
+    "elementAttack": {
+      "min": 76,
+      "max": 106,
+      "unit": "flat"
+    },
+    "schoolElement": {
+      "min": 63,
+      "max": 88,
+      "unit": "flat"
+    },
+    "vitality": {
+      "min": 21,
+      "max": 29,
+      "unit": "flat"
+    },
+    "endurance": {
+      "min": 21,
+      "max": 29,
+      "unit": "flat"
+    },
+    "breakShield": {
+      "min": 76,
+      "max": 106,
+      "unit": "flat"
+    },
+    "airShield": {
+      "min": 144,
+      "max": 200,
+      "unit": "flat"
+    },
+    "defense": {
+      "min": 198,
+      "max": 275,
+      "unit": "flat"
+    },
+    "maxHp": {
+      "min": 2320,
+      "max": 3222,
+      "unit": "flat"
+    },
+    "schoolRestraint": {
+      "min": 96,
+      "max": 133,
+      "unit": "flat"
+    },
+    "schoolDefense": {
+      "min": 109,
+      "max": 152,
+      "unit": "flat"
+    }
+  },
+  "bossPresets": [
+    {
+      "nameZh": "2.1英雄团本木桩",
+      "nameVi": "Mộc Trang Thiên Cơ Mê Thành (Anh Hùng — 2.1.3/4)",
+      "defense": 15635,
+      "antiRestraint": 16900,
+      "antiElement": 3039,
+      "antiCrit": 3030,
+      "block": 3303,
+      "defenseCoe": 13902,
+      "antiElementCoe": 2605,
+      "fullHitCoe": 7828,
+      "critLeftCoe": 1230,
+      "critRightCoe": 1988,
+      "fullHit": 3587,
+      "airShield": 1800,
+      "defenseLimitRate": 0.0
+    },
+    {
+      "nameZh": "2.1普通团本木桩",
+      "nameVi": "Mộc Trang Thiên Cơ Mê Thành (Thường)",
+      "defense": 12017,
+      "antiRestraint": 13900,
+      "antiElement": 2377,
+      "antiCrit": 2315,
+      "block": 2540,
+      "defenseCoe": 10743,
+      "antiElementCoe": 2266,
+      "fullHitCoe": 6045,
+      "critLeftCoe": 1275,
+      "critRightCoe": 1540,
+      "fullHit": 2760,
+      "airShield": 1800,
+      "defenseLimitRate": 0.0
+    }
+  ],
+  "recommendedBenchmarks": {
+    "hitCap": 3587,
+    "breakDefenseTarget": 6200,
+    "critTarget": 5000
+  },
+  "formula": {
+    "hitModel": "s2",
+    "defenseFloorRate": 0.0,
+    "mainStatToAttack": 4.6667,
+    "mainStatToBreakDef": 2.0,
+    "agilityToCrit": 1.6,
+    "agilityToHit": 0.83
+  },
+  "innerArts": [
+    {
+      "id": "po_fu",
+      "nameVi": "Phá Phủ",
+      "nameZh": "破釜",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "fire": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.8,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Tăng 8% Công Kích (Linh Vận: 10%). Hiệu quả ổn định theo % Công Kích.",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "ri_yue",
+      "nameVi": "Nhật Nguyệt Lưỡng Nghi",
+      "nameZh": "日月两仪",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "universal",
+      "baseTraitGain": 5.0,
+      "lingyunGain": 2.4,
+      "traitDescVi": "Tăng 5% Sát thương (hoặc giảm thương khi Khí Huyết thấp); Linh Vận tăng lên 7.5%.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "po_chong_yun",
+      "nameVi": "Phá Trọng Vân",
+      "nameZh": "破重云",
+      "primaryElement": "wood",
+      "defaultElements": {
+        "wood": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.6,
+      "lingyunGain": 1.1,
+      "traitDescVi": "Tăng sát thương lên Thủ Lĩnh & hồi nộ Tuyệt Kỹ nhanh hơn.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "duan_jin_ge",
+      "nameVi": "Đoạn Kim Qua",
+      "nameZh": "断金戈",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "fire": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.5,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Tăng sát thương kỹ năng Bộc Phát (phù hợp Toái Mộng, Huyền Cơ, Huyết Hà).",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.2.4"
+    },
+    {
+      "id": "dian_ming_lu",
+      "nameVi": "Điểm Minh Lô",
+      "nameZh": "点明炉",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.4,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Tăng sát thương kỹ năng Duy Trì (phù hợp Long Ngâm, Thần Tương, Cửu Linh).",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.2.4"
+    },
+    {
+      "id": "chong_xu",
+      "nameVi": "Xung Hư",
+      "nameZh": "冲虚",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.2,
+      "lingyunGain": 1.1,
+      "traitDescVi": "Tăng sát thương kỹ năng Đơn Thể (Thiên Vấn, Toái Mộng).",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.2.4"
+    },
+    {
+      "id": "mie_zhen",
+      "nameVi": "Diệt Trận",
+      "nameZh": "灭阵",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.6,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Tăng sát thương kỹ năng Quần Thể (Thần Tương, Cửu Linh, Long Ngâm, Huyền Cơ).",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "cui_feng",
+      "nameVi": "Tỏa Phong",
+      "nameZh": "摧锋",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.5,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Kích hoạt tăng mạnh Công Kích bộc phát theo chu kỳ đánh trúng (phù hợp tay đánh chuẩn nhịp).",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.1.4"
+    },
+    {
+      "id": "ming_gan_ge",
+      "nameVi": "Minh Can Qua",
+      "nameZh": "鸣干戈",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "fire": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.5,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Tăng sát thương cộng dồn theo số lần tung kỹ năng.",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.1.4"
+    },
+    {
+      "id": "lie_xing_zhu_yue",
+      "nameVi": "Liệt Tinh Trúc Nguyệt",
+      "nameZh": "裂星逐月",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.6,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Gia tăng Hội Tâm & sát thương truy kích trong chuỗi kỹ năng.",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.3.2"
+    },
+    {
+      "id": "jue_dian_fei_guang",
+      "nameVi": "Tuyệt Điện Phi Quang",
+      "nameZh": "绝电飞光",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "wood": 1
+      },
+      "rarity": "rare",
+      "role": "dps",
+      "baseTraitGain": 4.7,
+      "lingyunGain": 1.6,
+      "traitDescVi": "Nội công Hiếm: Tích điện gây sát thương bộc phát diện rộng + choáng ngắn PVP.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "fu_yang_tai_xu",
+      "nameVi": "Phủ Ngưỡng Thái Hư",
+      "nameZh": "俯仰太虚",
+      "primaryElement": "wood",
+      "defaultElements": {
+        "wood": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "support",
+      "baseTraitGain": 4.2,
+      "lingyunGain": 1.4,
+      "traitDescVi": "Giảm hồi chiêu Khinh Công / Giải Khống; cốt lõi cho Tố Vấn & PVP.",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "mu_yun_xi",
+      "nameVi": "Mộc Vân Khê",
+      "nameZh": "沐春风",
+      "primaryElement": "water",
+      "defaultElements": {
+        "water": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "healer",
+      "baseTraitGain": 4.3,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Hồi phục Khí Huyết & hỗ trợ đồng đội bền bỉ (Tố Tâm, Diệu Âm).",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.3.2"
+    },
+    {
+      "id": "bai_chuan",
+      "nameVi": "Bách Xuyên",
+      "nameZh": "百川",
+      "primaryElement": "water",
+      "defaultElements": {
+        "water": 4,
+        "earth": 1
+      },
+      "rarity": "gold",
+      "role": "support",
+      "baseTraitGain": 4.1,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Nội công Thủy tăng cường phòng thủ và nhịp hồi phục kỹ năng.",
+      "minVersion": "1.3.3",
+      "maxVersion": "2.3.2"
+    },
+    {
+      "id": "yu_chun_lin",
+      "nameVi": "Dục Xuân Lâm",
+      "nameZh": "浴春霖",
+      "primaryElement": "water",
+      "defaultElements": {
+        "water": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "healer",
+      "baseTraitGain": 4.5,
+      "lingyunGain": 1.5,
+      "traitDescVi": "Tăng trị liệu mục tiêu Khí Huyết thấp & hồi thêm sinh lực (Tố Tâm, Diệu Âm).",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "ling_xi",
+      "nameVi": "Linh Tê",
+      "nameZh": "灵犀",
+      "primaryElement": "water",
+      "defaultElements": {
+        "water": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "healer",
+      "baseTraitGain": 4.4,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Hồi khí lực & tăng cường độ trị liệu khi tung kỹ năng hồi máu.",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "bu_dong_ming_wang",
+      "nameVi": "Bất Động Minh Vương",
+      "nameZh": "不动明王",
+      "primaryElement": "earth",
+      "defaultElements": {
+        "earth": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "tank",
+      "baseTraitGain": 4.8,
+      "lingyunGain": 1.6,
+      "traitDescVi": "Tạo hộ thuẫn miễn thương mạnh mẽ cho Thiết Y Ngự, Thương Lan Trấn Hải & PVP.",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "yu_qian_shan",
+      "nameVi": "Ngự Thiên Sơn",
+      "nameZh": "御千山",
+      "primaryElement": "earth",
+      "defaultElements": {
+        "earth": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "tank",
+      "baseTraitGain": 4.5,
+      "lingyunGain": 1.8,
+      "traitDescVi": "Giảm sát thương nhận vào liên tục & tăng Phòng Ngự cho Tanker / Tố Vấn PVP.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "chen_yuan",
+      "nameVi": "Trầm Uyên",
+      "nameZh": "沉渊",
+      "primaryElement": "earth",
+      "defaultElements": {
+        "earth": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "tank",
+      "baseTraitGain": 4.3,
+      "lingyunGain": 1.4,
+      "traitDescVi": "Khi chịu sát thương cao sẽ nhận giảm thương theo phần trăm.",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "zhi_shui_jue",
+      "nameVi": "Chỉ Thủy Quyết",
+      "nameZh": "止水诀",
+      "primaryElement": "water",
+      "defaultElements": {
+        "water": 4,
+        "earth": 1
+      },
+      "rarity": "gold",
+      "role": "support",
+      "baseTraitGain": 4.1,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Tăng Phòng Ngự và Khiên Khí ổn định trong PVP Bang Chiến.",
+      "minVersion": "1.3.3",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "lin_feng_jue_ren",
+      "nameVi": "Lẫm Phong Tuyệt Nhẫn",
+      "nameZh": "凛风绝刃",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "wood": 1
+      },
+      "rarity": "rare",
+      "role": "dps",
+      "baseTraitGain": 6.4,
+      "lingyunGain": 2.6,
+      "traitDescVi": "Nội công Hiếm chủ lực Mùa 2: Cộng thẳng Hội Tâm cao (400 / Linh Vận 600) + sát thương bạo kích.",
+      "minVersion": "2.1.2",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "kun_wu_duan_yu",
+      "nameVi": "Côn Ngô Đoạn Ngọc",
+      "nameZh": "昆吾断玉",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "rare",
+      "role": "dps",
+      "baseTraitGain": 5.6,
+      "lingyunGain": 2.0,
+      "traitDescVi": "Nội công Hiếm: Tăng mạnh ST Hội Tâm (14% / Linh Vận 19.2%), cực mạnh khi Hội Tâm cao.",
+      "minVersion": "2.1.2",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "liao_ye",
+      "nameVi": "Liêu Dã",
+      "nameZh": "燎野",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.5,
+      "lingyunGain": 1.1,
+      "traitDescVi": "Tăng trực tiếp 4.55% sát thương ổn định (Linh Vận 5.6%), thay thế tốt cho Nhật Nguyệt Lưỡng Nghi.",
+      "minVersion": "2.1.2",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "cui_feng_di",
+      "nameVi": "Thối Phong Đích",
+      "nameZh": "淬锋镝",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "fire": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 5.1,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Chuyên biệt lối chơi Nguyên Tố: Tăng 5% sát thương nguyên tố + Bỏ qua kháng nguyên tố.",
+      "minVersion": "2.1.2",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "fen_hui",
+      "nameVi": "Phần Uế",
+      "nameZh": "焚秽",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.9,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Tăng Khắc Chế Thủ Lĩnh + thiêu đốt liên tục theo thời gian.",
+      "minVersion": "2.1.2",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "ming_you",
+      "nameVi": "Minh Hựu",
+      "nameZh": "明佑",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.7,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Kích hoạt luân phiên buff Phá Phòng / Khắc Chế Thủ Lĩnh / Tấn Công Toàn Nguyên Tố.",
+      "minVersion": "2.1.2",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "tong_wei",
+      "nameVi": "Thông Vi",
+      "nameZh": "通微",
+      "primaryElement": "wood",
+      "defaultElements": {
+        "wood": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "universal",
+      "baseTraitGain": 4.6,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Cộng Khắc Chế Thủ Lĩnh + sát thương kèm theo, đa dụng cho cả DPS và Tố Vấn.",
+      "minVersion": "2.1.2",
+      "maxVersion": "3.2.4"
+    },
+    {
+      "id": "han_jin_que",
+      "nameVi": "Hám Kim Khuyết",
+      "nameZh": "撼金阙",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "earth": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.8,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Gây sát thương bổ sung theo chu kỳ, mạnh đầu Mùa 2 (2.1.x–2.2.x).",
+      "minVersion": "2.1.2",
+      "maxVersion": "2.2.4"
+    },
+    {
+      "id": "xiao_gan_ge",
+      "nameVi": "Tiêu Can Qua",
+      "nameZh": "销干戈",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "fire": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.7,
+      "lingyunGain": 1.2,
+      "traitDescVi": "Tăng Khắc Chế Lưu Phái & sát thương kỹ năng, dùng tốt cho cả PVE và PVP Bang Chiến.",
+      "minVersion": "2.1.2",
+      "maxVersion": "2.3.2"
+    },
+    {
+      "id": "xu_chun_qiu",
+      "nameVi": "Tự Xuân Thu",
+      "nameZh": "序春秋",
+      "primaryElement": "wood",
+      "defaultElements": {
+        "wood": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 5.5,
+      "lingyunGain": 1.3,
+      "traitDescVi": "Ra mắt bản 2.1.3: Gây sát thương cố định cao lên quái & hồi nộ Tuyệt Kỹ nhanh.",
+      "minVersion": "2.1.4",
+      "maxVersion": "2.2.4"
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "id": "v4_1_1",
+  "version": "4.1.1+",
+  "label": "v4.1.1+ — Mùa 4 Mới Nhất CN (Nhánh main/dev 07/2026)",
+  "shortLabel": "v4.1.1+ (Mùa 4 CN)",
+  "season": 4,
+  "cnReleaseDate": "2026-07-02 ~ 2026-07-31",
+  "vngReleaseDate": "Sau Mùa 3",
+  "isDefault": false,
+  "dataSource": "direct_git",
+  "sourceCommit": {
+    "fullHash": "d831d871f3d05894afd645da640a5ce17051316c",
+    "shortHash": "d831d87",
+    "commitDate": "2026-07-31",
+    "subject": "Update sy treat4.1.1 (#33)"
+  },
+  "secondaryCommit": {
+    "fullHash": "ed271b6793bb8f2cf6a0a4f4970bccf8d375738b",
+    "shortHash": "ed271b6",
+    "commitDate": "2026-07-02",
+    "subject": "灵韵词条支持 (#32)"
+  },
+  "sourceFiles": [
+    "NshmCalculator.MudClient/wwwroot/data/config_KiUpdate.json @ ed271b6/d831d87",
+    "NshmCalculator.MudClient/wwwroot/data/config_syTreat.json @ d831d87 (v4.1.1)"
+  ],
+  "milestoneNote": "Mùa 4 (Nghịch Thủy Hàn: Tân Thế Giới) nén toàn bộ chỉ số (Công Kích 26–33, Sức Mạnh/Khí Hải 7–10, Khắc Chế Thủ Lĩnh 0.4%–1.2%); hệ thống Nội Công Mùa 4 mới.",
+  "unlockedClasses": [
+    "suimeng",
+    "tieyi",
+    "xuehe",
+    "shenxiang",
+    "suwen",
+    "jiuling",
+    "longyin",
+    "xuanji",
+    "chaoguang",
+    "canglan",
+    "hongyin"
+  ],
+  "features": {
+    "artifactSystem": true,
+    "longyinWeiting": true,
+    "wuyunSystem": true,
+    "statSquish": true
+  },
+  "statRanges": {
+    "attack": {
+      "min": 26,
+      "max": 33,
+      "unit": "flat"
+    },
+    "mainStat": {
+      "min": 7,
+      "max": 10,
+      "unit": "flat"
+    },
+    "agility": {
+      "min": 7,
+      "max": 10,
+      "unit": "flat"
+    },
+    "minMaxAttack": {
+      "min": 23,
+      "max": 36,
+      "unit": "flat"
+    },
+    "bossRestraint": {
+      "min": 0.4,
+      "max": 1.2,
+      "unit": "percent"
+    },
+    "breakDefense": {
+      "min": 26,
+      "max": 33,
+      "unit": "flat"
+    },
+    "crit": {
+      "min": 52,
+      "max": 66,
+      "unit": "flat"
+    },
+    "hit": {
+      "min": 34,
+      "max": 45,
+      "unit": "flat"
+    },
+    "elementAttack": {
+      "min": 20,
+      "max": 26,
+      "unit": "flat"
+    },
+    "schoolElement": {
+      "min": 16,
+      "max": 22,
+      "unit": "flat"
+    },
+    "vitality": {
+      "min": 7,
+      "max": 10,
+      "unit": "flat"
+    },
+    "endurance": {
+      "min": 7,
+      "max": 10,
+      "unit": "flat"
+    },
+    "breakShield": {
+      "min": 19,
+      "max": 26,
+      "unit": "flat"
+    },
+    "airShield": {
+      "min": 27,
+      "max": 37,
+      "unit": "flat"
+    },
+    "defense": {
+      "min": 25,
+      "max": 35,
+      "unit": "flat"
+    },
+    "maxHp": {
+      "min": 428,
+      "max": 594,
+      "unit": "flat"
+    },
+    "schoolRestraint": {
+      "min": 18,
+      "max": 25,
+      "unit": "flat"
+    },
+    "schoolDefense": {
+      "min": 20,
+      "max": 28,
+      "unit": "flat"
+    }
+  },
+  "kiUpdateMaxRates": {
+    "攻击": 1.49,
+    "力量/气海": 1.42,
+    "首领克制": 1.1,
+    "破防": 0.91,
+    "会心": 0.91,
+    "身法": 0.84,
+    "最小攻击": 0.78,
+    "最大攻击": 0.78,
+    "耐力": 0.45,
+    "根骨": 0.45
+  },
+  "bossPresets": [
+    {
+      "nameZh": "4.1新世界团本木桩",
+      "nameVi": "Mộc Trang Mùa 4 (Sau nén chỉ số — 4.1.1)",
+      "defense": 2200,
+      "antiRestraint": 1200,
+      "antiElement": 450,
+      "antiCrit": 550,
+      "block": 680,
+      "defenseCoe": 1800,
+      "antiElementCoe": 450,
+      "fullHitCoe": 1500,
+      "critLeftCoe": 0,
+      "critRightCoe": 2290,
+      "fullHit": 750,
+      "airShield": 200,
+      "defenseLimitRate": 0.1
+    }
+  ],
+  "recommendedBenchmarks": {
+    "hitCap": 750,
+    "breakDefenseTarget": 1200,
+    "critTarget": 1534
+  },
+  "formula": {
+    "hitModel": "s4",
+    "defenseFloorRate": 0.1,
+    "mainStatToAttack": 3.0,
+    "mainStatToBreakDef": 1.5,
+    "agilityToCrit": 6.0,
+    "agilityToHit": 1.2
+  },
+  "innerArts": [
+    {
+      "id": "ri_yue",
+      "nameVi": "Nhật Nguyệt Lưỡng Nghi",
+      "nameZh": "日月两仪",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "universal",
+      "baseTraitGain": 5.0,
+      "lingyunGain": 2.4,
+      "traitDescVi": "Tăng 5% Sát thương (hoặc giảm thương khi Khí Huyết thấp); Linh Vận tăng lên 7.5%.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "po_chong_yun",
+      "nameVi": "Phá Trọng Vân",
+      "nameZh": "破重云",
+      "primaryElement": "wood",
+      "defaultElements": {
+        "wood": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.6,
+      "lingyunGain": 1.1,
+      "traitDescVi": "Tăng sát thương lên Thủ Lĩnh & hồi nộ Tuyệt Kỹ nhanh hơn.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "jue_dian_fei_guang",
+      "nameVi": "Tuyệt Điện Phi Quang",
+      "nameZh": "绝电飞光",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "wood": 1
+      },
+      "rarity": "rare",
+      "role": "dps",
+      "baseTraitGain": 4.7,
+      "lingyunGain": 1.6,
+      "traitDescVi": "Nội công Hiếm: Tích điện gây sát thương bộc phát diện rộng + choáng ngắn PVP.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "yu_qian_shan",
+      "nameVi": "Ngự Thiên Sơn",
+      "nameZh": "御千山",
+      "primaryElement": "earth",
+      "defaultElements": {
+        "earth": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "tank",
+      "baseTraitGain": 4.5,
+      "lingyunGain": 1.8,
+      "traitDescVi": "Giảm sát thương nhận vào liên tục & tăng Phòng Ngự cho Tanker / Tố Vấn PVP.",
+      "minVersion": "1.3.3",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "cai_feng",
+      "nameVi": "Tài Phong",
+      "nameZh": "裁锋",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "fire": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.53,
+      "lingyunGain": 1.42,
+      "traitDescVi": "Mùa 4 (trích xuất trực tiếp v4.1.1): Nội công Kim chủ lực tăng Công Kích & Phá Phòng.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "zhuo_xing",
+      "nameVi": "Chước Tinh",
+      "nameZh": "灼星",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "rare",
+      "role": "dps",
+      "baseTraitGain": 4.9,
+      "lingyunGain": 2.45,
+      "traitDescVi": "Nội công Hiếm Mùa 4 (trích xuất v4.1.1): Sát thương bộc phát hỏa tinh, Linh Vận +2.45%.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "ling_qiong",
+      "nameVi": "Linh Khung",
+      "nameZh": "灵穹",
+      "primaryElement": "wood",
+      "defaultElements": {
+        "wood": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "universal",
+      "baseTraitGain": 2.79,
+      "lingyunGain": 0.93,
+      "traitDescVi": "Mùa 4 (trích xuất v4.1.1): Tăng hiệu suất kỹ năng và hồi phục chu kỳ.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "zhu_ming",
+      "nameVi": "Châu Minh",
+      "nameZh": "珠明",
+      "primaryElement": "water",
+      "defaultElements": {
+        "water": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "healer",
+      "baseTraitGain": 3.5,
+      "lingyunGain": 1.17,
+      "traitDescVi": "Mùa 4 (trích xuất v4.1.1): Nội công Thủy tăng cường trị liệu & hỗ trợ đồng đội.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "duan_han_mang",
+      "nameVi": "Đoán Hàn Mang",
+      "nameZh": "锻寒芒",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.4,
+      "lingyunGain": 1.5,
+      "traitDescVi": "Mùa 4 (trích xuất v4.1.1): Tăng Hội Tâm & ST Hội Tâm ổn định sau nén chỉ số.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "wu_yun_yao",
+      "nameVi": "Ngũ Uẩn Dao",
+      "nameZh": "五蕴谣",
+      "primaryElement": "water",
+      "defaultElements": {
+        "water": 4,
+        "wood": 1
+      },
+      "rarity": "gold",
+      "role": "healer",
+      "baseTraitGain": 3.6,
+      "lingyunGain": 0.97,
+      "traitDescVi": "Mùa 4 (trích xuất v4.1.1): Gia tăng buff nhóm và chỉ số hồi phục.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "gu_lei",
+      "nameVi": "Cố Lũy",
+      "nameZh": "固垒",
+      "primaryElement": "earth",
+      "defaultElements": {
+        "earth": 4,
+        "water": 1
+      },
+      "rarity": "gold",
+      "role": "tank",
+      "baseTraitGain": 3.8,
+      "lingyunGain": 1.24,
+      "traitDescVi": "Mùa 4 (trích xuất v4.1.1): Giảm sát thương & tăng Phòng Ngự cho Tanker / PVP.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "chu_kuang_ge",
+      "nameVi": "Sở Cuồng Ca",
+      "nameZh": "楚狂歌",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "metal": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.2,
+      "lingyunGain": 1.09,
+      "traitDescVi": "Mùa 4 (trích xuất v4.1.1): Tăng sát thương khi nhiều địch xung quanh.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "zhong_miao",
+      "nameVi": "Chúng Diệu",
+      "nameZh": "众妙",
+      "primaryElement": "wood",
+      "defaultElements": {
+        "wood": 4,
+        "metal": 1
+      },
+      "rarity": "rare",
+      "role": "dps",
+      "baseTraitGain": 4.83,
+      "lingyunGain": 1.61,
+      "traitDescVi": "Nội công Hiếm Mùa 4 (trích xuất v4.1.1): Tăng sát thương kỹ năng đa tầng.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "cheng_ying",
+      "nameVi": "Thừa Ảnh",
+      "nameZh": "承影",
+      "primaryElement": "metal",
+      "defaultElements": {
+        "metal": 4,
+        "fire": 1
+      },
+      "rarity": "rare",
+      "role": "dps",
+      "baseTraitGain": 4.64,
+      "lingyunGain": 2.32,
+      "traitDescVi": "Nội công Hiếm Mùa 4 (trích xuất v4.1.1): Khuếch đại sát thương bộc phát, Linh Vận +2.32%.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    },
+    {
+      "id": "jin_yuan",
+      "nameVi": "Tẫn Nguyên",
+      "nameZh": "烬原",
+      "primaryElement": "fire",
+      "defaultElements": {
+        "fire": 4,
+        "earth": 1
+      },
+      "rarity": "gold",
+      "role": "dps",
+      "baseTraitGain": 4.35,
+      "lingyunGain": 1.4,
+      "traitDescVi": "Mùa 4 (trích xuất v4.1.1): Nội công Hỏa duy trì sát thương ổn định.",
+      "minVersion": "4.1.1",
+      "maxVersion": "4.1.1"
+    }
+  ]
+}
